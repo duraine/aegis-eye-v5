@@ -10,7 +10,7 @@
 # ============================================================
 
 param(
-    [string]$RepoUrl = "https://github.com/YOUR_USER/aegis-eye-v5.git",
+    [string]$RepoUrl = "https://github.com/duraine/aegis-eye-v5.git",
     [string]$Branch = "main",
     [string]$InstallPath = "C:\AegisEye",
     [int]$Port = 3001,
