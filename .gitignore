@@ -29,3 +29,7 @@ npm-debug.log*
 # Electron build artifacts
 dist-electron/
 release/
+
+# Python
+__pycache__/
+*.pyc
